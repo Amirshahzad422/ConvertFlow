@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "intern/arshia",
+    "intern/saad",
+    "main"
+  ],
+  "parent": {
+    "intern/arshia": "main",
+    "intern/saad": "main",
+    "main": null
+  },
+  "order": [
+    "main",
+    "intern/arshia",
+    "intern/saad"
+  ]
+}
